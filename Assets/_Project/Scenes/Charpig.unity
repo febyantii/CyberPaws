@@ -259,29 +259,6 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
---- !u!1 &2041793543 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5177130445616643746, guid: d9cc44fd9535d1a4a8e10b586355ef87, type: 3}
-  m_PrefabInstance: {fileID: 1018290125678485945}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &2041793544
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2041793543}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7432e4d876cea5d4daa819ba8192b068, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  pattern: 0
-  moveSpeed: 2
-  travelDistance: 3
-  waitTime: 3
-  defaultSpriteFacesRight: 0
-  useAnimatorForLeftRight: 0
 --- !u!1001 &1018290125678485945
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -337,10 +314,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 5177130445616643746, guid: d9cc44fd9535d1a4a8e10b586355ef87, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 2041793544}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d9cc44fd9535d1a4a8e10b586355ef87, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
