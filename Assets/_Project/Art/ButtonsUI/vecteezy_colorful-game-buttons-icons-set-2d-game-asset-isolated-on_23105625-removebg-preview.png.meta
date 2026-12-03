@@ -1,0 +1,818 @@
+fileFormatVersion: 2
+guid: 404244aa11ada084eab140e6b3ed05b3
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 423
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3501b41e73bdc1946b0b0252295c0b39
+      internalID: -1409306324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 423
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1a00c507b2f00a4a8c1d67ee7b2e371
+      internalID: 991727441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 423
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83bd235ad33a34344bc9377c0ffda931
+      internalID: -643891231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 425
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6ef6dc7446ebcc46b615c295b0d1712
+      internalID: 276345123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 378
+        width: 87
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70e410eaa777d604ab841b0709cc1928
+      internalID: -57625797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 378
+        width: 88
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9404d7ba9c066b043bafc1febc1ecd22
+      internalID: -1368053704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 378
+        width: 89
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2376d06f2979154593df9bd2bab3e3e
+      internalID: 1162744258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 377
+        width: 88
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b8e92142ea358a48b349ebad6f83d5a
+      internalID: 12106542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 309
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a60148d59502af489ba5d267aed9ba8
+      internalID: -1069299722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 309
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb8344ed7bc4948489961fd3fb48109f
+      internalID: -1080595068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 309
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 426bd8e89c22ab942a1c5181171ce4e4
+      internalID: -604001682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 309
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64d69fbfc69a24043b888b60024ae7bc
+      internalID: -315034219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 263
+        width: 87
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f536465fb60c20f44add898211894deb
+      internalID: -1234966179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 263
+        width: 88
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2354e8e93e38dce469913c9b50e7a580
+      internalID: 2111680482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 263
+        width: 88
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7161386d2c76504eb14e5b250b4dbe6
+      internalID: 2054308940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 262
+        width: 88
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9616929c70f87e44b7518c51f6267b2
+      internalID: 793707621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 193
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed0f4e058de3e6342ac50bdd2c446bf9
+      internalID: 409822614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 193
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6d8d5892e7df364cbef927ad90151a8
+      internalID: 1001119205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 193
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c8a6475e5e4e384dbf4a17f27be9962
+      internalID: 1340322532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 194
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35bb372ead8e0be4080ad3348199bdcf
+      internalID: 993337709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 147
+        width: 87
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49bc81598da02ef43ac108a2d43672ca
+      internalID: -254444530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 147
+        width: 88
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d8873057717c7c4ca9873e4624e9702
+      internalID: 96969702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 148
+        width: 88
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08de2e740bfd02248a618286eb6c45e4
+      internalID: 245083206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 147
+        width: 87
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27552bd610422924c8916f84fae4de53
+      internalID: 244305736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_24
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 77
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2219014d62ff81f41a93ab40584cde3f
+      internalID: 1007966700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_25
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 77
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0330b90cce384634caac0f4d9d2d4085
+      internalID: 654275225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_26
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 77
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35779a955364ef34193248ad28ed4c5f
+      internalID: 1515368589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_27
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 78
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec7e9015afbb0e84386e99a730221321
+      internalID: 476484752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_28
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 32
+        width: 87
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 577bd5ceb1b70ad4e97c99c864d72fe2
+      internalID: -1053939830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_29
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 32
+        width: 88
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e4f13e7f19504d46b990b94645f4afb
+      internalID: 415344406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_30
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 32
+        width: 88
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a14c89431be1af244b059bb2ed616fb8
+      internalID: 383459657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_31
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 32
+        width: 87
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56ea2804914f60342b80e95dc71de617
+      internalID: -2024300386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_0: -1409306324
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_1: 991727441
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_10: -604001682
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_11: -315034219
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_12: -1234966179
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_13: 2111680482
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_14: 2054308940
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_15: 793707621
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_16: 409822614
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_17: 1001119205
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_18: 1340322532
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_19: 993337709
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_2: -643891231
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_20: -254444530
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_21: 96969702
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_22: 245083206
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_23: 244305736
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_24: 1007966700
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_25: 654275225
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_26: 1515368589
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_27: 476484752
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_28: -1053939830
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_29: 415344406
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_3: 276345123
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_30: 383459657
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_31: -2024300386
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_4: -57625797
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_5: -1368053704
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_6: 1162744258
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_7: 12106542
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_8: -1069299722
+      vecteezy_colorful-game-buttons-icons-set-2d-game-asset-isolated-on_23105625-removebg-preview_9: -1080595068
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
