@@ -259,7 +259,11 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
+<<<<<<< HEAD
 --- !u!1001 &8531476487218381188
+=======
+--- !u!1001 &1018290125678485945
+>>>>>>> 9c82e3b838facd11e0ae01608c392cf158fe0d84
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -315,7 +319,11 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
+<<<<<<< HEAD
   m_SourcePrefab: {fileID: 100100000, guid: 47f61be8482608a41b9d4de612cdebaa, type: 3}
+=======
+  m_SourcePrefab: {fileID: 100100000, guid: d9cc44fd9535d1a4a8e10b586355ef87, type: 3}
+>>>>>>> 9c82e3b838facd11e0ae01608c392cf158fe0d84
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
