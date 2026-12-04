@@ -855,6 +855,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 281484771}
   m_CullTransparentMesh: 1
+--- !u!114 &290083104 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2668729101602362229, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
+  m_PrefabInstance: {fileID: 2113023462}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da22da9ef7f00ff4c95ac226046d2aa4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &296273618
 GameObject:
   m_ObjectHideFlags: 0
@@ -3942,15 +3953,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4387300194952986285, guid: 47f61be8482608a41b9d4de612cdebaa, type: 3}
       propertyPath: m_Radius
-      value: 1.3173954
+      value: 2.9393966
       objectReference: {fileID: 0}
     - target: {fileID: 4387300194952986285, guid: 47f61be8482608a41b9d4de612cdebaa, type: 3}
       propertyPath: m_Offset.x
-      value: -0.48125535
+      value: -0.21138863
       objectReference: {fileID: 0}
     - target: {fileID: 4387300194952986285, guid: 47f61be8482608a41b9d4de612cdebaa, type: 3}
       propertyPath: m_Offset.y
       value: -0.076859415
+      objectReference: {fileID: 0}
+    - target: {fileID: 4387300194952986285, guid: 47f61be8482608a41b9d4de612cdebaa, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4387300194952986285, guid: 47f61be8482608a41b9d4de612cdebaa, type: 3}
+      propertyPath: m_UsedByEffector
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4453579643822152030, guid: 47f61be8482608a41b9d4de612cdebaa, type: 3}
       propertyPath: m_Size.x
@@ -3958,7 +3977,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4453579643822152030, guid: 47f61be8482608a41b9d4de612cdebaa, type: 3}
       propertyPath: m_Size.y
-      value: 4.2453876
+      value: 3.936027
       objectReference: {fileID: 0}
     - target: {fileID: 4453579643822152030, guid: 47f61be8482608a41b9d4de612cdebaa, type: 3}
       propertyPath: m_Offset.x
@@ -3966,7 +3985,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4453579643822152030, guid: 47f61be8482608a41b9d4de612cdebaa, type: 3}
       propertyPath: m_Offset.y
-      value: -0.0059649893
+      value: -0.1606453
+      objectReference: {fileID: 0}
+    - target: {fileID: 4453579643822152030, guid: 47f61be8482608a41b9d4de612cdebaa, type: 3}
+      propertyPath: m_IsTrigger
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5615772101809834667, guid: 47f61be8482608a41b9d4de612cdebaa, type: 3}
+      propertyPath: m_Size.x
+      value: 2.8284824
+      objectReference: {fileID: 0}
+    - target: {fileID: 5615772101809834667, guid: 47f61be8482608a41b9d4de612cdebaa, type: 3}
+      propertyPath: m_Size.y
+      value: 3.1970503
+      objectReference: {fileID: 0}
+    - target: {fileID: 5615772101809834667, guid: 47f61be8482608a41b9d4de612cdebaa, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.44889876
+      objectReference: {fileID: 0}
+    - target: {fileID: 5615772101809834667, guid: 47f61be8482608a41b9d4de612cdebaa, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.40480545
+      objectReference: {fileID: 0}
+    - target: {fileID: 5615772101809834667, guid: 47f61be8482608a41b9d4de612cdebaa, type: 3}
+      propertyPath: m_IsTrigger
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6323,21 +6366,37 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   npcName: Chicken
   dialogueList:
-  - characterName: 
-    characterAvatar: {fileID: 0}
-    sentence: 
-  - characterName: 
-    characterAvatar: {fileID: 0}
-    sentence: 
-  - characterName: 
-    characterAvatar: {fileID: 0}
-    sentence: 
-  - characterName: 
-    characterAvatar: {fileID: 0}
-    sentence: 
+  - characterName: Chick Chicken
+    characterAvatar: {fileID: 2143699974, guid: b1fc682ac7538414ca93887f82b6c40d, type: 3}
+    sentence: '"Agent Pip, what a rotten day. My business payment app, PawPey, started
+      glitching right after I downloaded it from a promo link, and now it''s asking
+      to access all my contacts. Is that normal?"'
+  - characterName: Agent Pip
+    characterAvatar: {fileID: 21300000, guid: c08fabe495670e24488e920ca9484d55, type: 3}
+    sentence: '"That''s a huge red flag, Chick! Legit apps never ask for permissions
+      they don''t actually need. Let''s compare it side-by-side with the real one."'
+  - characterName: Chick Chicken
+    characterAvatar: {fileID: -158398994, guid: b1fc682ac7538414ca93887f82b6c40d, type: 3}
+    sentence: '"Oh no... Looking closely, the logo, developer name, and permissions
+      are totally sketchy and completely off from the real app!"'
+  - characterName: Agent Pip
+    characterAvatar: {fileID: 21300000, guid: c08fabe495670e24488e920ca9484d55, type: 3}
+    sentence: '"Great catch, Chick. We spotted and blocked that fake spyware app
+      before it could steal your cafe''s customer data.'
   interactPrompt: {fileID: 1877791817}
-  movementScript: {fileID: 0}
+  movementScript: {fileID: 1146147499}
   minigameSceneName: Level7
+--- !u!114 &1146147499 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3575334059383691505, guid: bc1357ca3ec9ec54ab14c7e9f753164d, type: 3}
+  m_PrefabInstance: {fileID: 1266509839}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1146147497}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7432e4d876cea5d4daa819ba8192b068, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1248264468
 GameObject:
   m_ObjectHideFlags: 0
@@ -6480,6 +6539,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3119367329328067339, guid: bc1357ca3ec9ec54ab14c7e9f753164d, type: 3}
+      propertyPath: m_Size.x
+      value: 2.8568244
+      objectReference: {fileID: 0}
+    - target: {fileID: 3119367329328067339, guid: bc1357ca3ec9ec54ab14c7e9f753164d, type: 3}
+      propertyPath: m_Size.y
+      value: 4.7629895
+      objectReference: {fileID: 0}
+    - target: {fileID: 3119367329328067339, guid: bc1357ca3ec9ec54ab14c7e9f753164d, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.64520556
+      objectReference: {fileID: 0}
+    - target: {fileID: 3119367329328067339, guid: bc1357ca3ec9ec54ab14c7e9f753164d, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.17251794
+      objectReference: {fileID: 0}
     - target: {fileID: 3388692328282827959, guid: bc1357ca3ec9ec54ab14c7e9f753164d, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.29528952
@@ -6531,6 +6606,18 @@ PrefabInstance:
     - target: {fileID: 5929743661463978634, guid: bc1357ca3ec9ec54ab14c7e9f753164d, type: 3}
       propertyPath: m_Name
       value: CHICKEN
+      objectReference: {fileID: 0}
+    - target: {fileID: 8274215841137359406, guid: bc1357ca3ec9ec54ab14c7e9f753164d, type: 3}
+      propertyPath: m_Radius
+      value: 2.6283703
+      objectReference: {fileID: 0}
+    - target: {fileID: 8274215841137359406, guid: bc1357ca3ec9ec54ab14c7e9f753164d, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.6030081
+      objectReference: {fileID: 0}
+    - target: {fileID: 8274215841137359406, guid: bc1357ca3ec9ec54ab14c7e9f753164d, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8637250891293526671, guid: bc1357ca3ec9ec54ab14c7e9f753164d, type: 3}
       propertyPath: m_SortingLayer
@@ -13401,10 +13488,34 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1717342106293753623, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2354033589812929683, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
+      propertyPath: m_Size.x
+      value: 3.1566775
+      objectReference: {fileID: 0}
+    - target: {fileID: 2354033589812929683, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
+      propertyPath: m_Size.y
+      value: 4.3606915
+      objectReference: {fileID: 0}
+    - target: {fileID: 2354033589812929683, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.7066616
+      objectReference: {fileID: 0}
+    - target: {fileID: 2354033589812929683, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.092930235
+      objectReference: {fileID: 0}
     - target: {fileID: 2668729101602362229, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
       propertyPath: interactPrompt
       value: 
       objectReference: {fileID: 1271325422}
+    - target: {fileID: 2668729101602362229, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
+      propertyPath: movementScript
+      value: 
+      objectReference: {fileID: 290083104}
     - target: {fileID: 2668729101602362229, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
       propertyPath: minigameSceneName
       value: Level6
@@ -13413,6 +13524,59 @@ PrefabInstance:
       propertyPath: dialogueList.Array.size
       value: 4
       objectReference: {fileID: 0}
+    - target: {fileID: 2668729101602362229, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
+      propertyPath: dialogueList.Array.data[0].sentence
+      value: '"Agent Pip, help! Someone''s hijacked my clothing store account and
+        messed up my product catalog! I don''t get it, I used an easy-to-remember
+        sequential number password."'
+      objectReference: {fileID: 0}
+    - target: {fileID: 2668729101602362229, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
+      propertyPath: dialogueList.Array.data[1].sentence
+      value: '"Easy for you to remember, Pino, means easy for hacker bots to guess!
+        Open up the Password Builder so we can lock down your account right now."'
+      objectReference: {fileID: 0}
+    - target: {fileID: 2668729101602362229, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
+      propertyPath: dialogueList.Array.data[2].sentence
+      value: '"Whoa, it just jumped to ''Strong''! No automated bot is ever cracking
+        a password this complex."'
+      objectReference: {fileID: 0}
+    - target: {fileID: 2668729101602362229, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
+      propertyPath: dialogueList.Array.data[3].sentence
+      value: '"Nice work! Your store account is officially locked down tight with
+        top-tier security."'
+      objectReference: {fileID: 0}
+    - target: {fileID: 2668729101602362229, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
+      propertyPath: dialogueList.Array.data[0].characterName
+      value: Pino Penguin
+      objectReference: {fileID: 0}
+    - target: {fileID: 2668729101602362229, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
+      propertyPath: dialogueList.Array.data[1].characterName
+      value: Agent Pip
+      objectReference: {fileID: 0}
+    - target: {fileID: 2668729101602362229, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
+      propertyPath: dialogueList.Array.data[2].characterName
+      value: Pino Penguin
+      objectReference: {fileID: 0}
+    - target: {fileID: 2668729101602362229, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
+      propertyPath: dialogueList.Array.data[3].characterName
+      value: Agent Pip
+      objectReference: {fileID: 0}
+    - target: {fileID: 2668729101602362229, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
+      propertyPath: dialogueList.Array.data[0].characterAvatar
+      value: 
+      objectReference: {fileID: -2008582429, guid: 5cc7b98fdc10e2f4583d05a9c9c0b627, type: 3}
+    - target: {fileID: 2668729101602362229, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
+      propertyPath: dialogueList.Array.data[1].characterAvatar
+      value: 
+      objectReference: {fileID: 21300000, guid: c08fabe495670e24488e920ca9484d55, type: 3}
+    - target: {fileID: 2668729101602362229, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
+      propertyPath: dialogueList.Array.data[2].characterAvatar
+      value: 
+      objectReference: {fileID: 1553485301, guid: 5cc7b98fdc10e2f4583d05a9c9c0b627, type: 3}
+    - target: {fileID: 2668729101602362229, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
+      propertyPath: dialogueList.Array.data[3].characterAvatar
+      value: 
+      objectReference: {fileID: 21300000, guid: c08fabe495670e24488e920ca9484d55, type: 3}
     - target: {fileID: 3997591033537375151, guid: 2335f1c905c6a6049b4a20588e0ab251, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.2984826
@@ -13503,23 +13667,38 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: da22da9ef7f00ff4c95ac226046d2aa4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  npcName: Piggy
+  npcName: Penny Pig
   dialogueList:
-  - characterName: 
-    characterAvatar: {fileID: 0}
-    sentence: 
-  - characterName: 
-    characterAvatar: {fileID: 0}
-    sentence: 
-  - characterName: 
-    characterAvatar: {fileID: 0}
-    sentence: 
-  - characterName: 
-    characterAvatar: {fileID: 0}
-    sentence: 
+  - characterName: Penny Pig
+    characterAvatar: {fileID: -678963367, guid: 1f4a42a0476b2cd4e9568f69c610d251, type: 3}
+    sentence: '"Help, Agent Pip! Someone from the bank just called saying my store
+      account is being hacked, and I need to read them the OTP code from my SMS right
+      now to keep my money safe!"'
+  - characterName: Agent Pip
+    characterAvatar: {fileID: 21300000, guid: c08fabe495670e24488e920ca9484d55, type: 3}
+    sentence: '"Hold on, Penny! Don''t give them that code! That''s a classic scam
+      pretending to be the bank. Hit the Deny button right now before it''s too late!"'
+  - characterName: Penny Pig
+    characterAvatar: {fileID: -678963367, guid: 1f4a42a0476b2cd4e9568f69c610d251, type: 3}
+    sentence: '"D-done! Did it block the fake transaction?"'
+  - characterName: Agent Pip
+    characterAvatar: {fileID: 21300000, guid: c08fabe495670e24488e920ca9484d55, type: 3}
+    sentence: '"Take a deep breath, Penny. Smart move acting so fast. The transaction
+      is blocked and your money is completely safe."'
   interactPrompt: {fileID: 1523610995}
-  movementScript: {fileID: 0}
+  movementScript: {fileID: 2117856540}
   minigameSceneName: Level5
+--- !u!114 &2117856540 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 321394039077801749, guid: 47f61be8482608a41b9d4de612cdebaa, type: 3}
+  m_PrefabInstance: {fileID: 770919883}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2117856538}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7432e4d876cea5d4daa819ba8192b068, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &2125377958
 GameObject:
   m_ObjectHideFlags: 0
