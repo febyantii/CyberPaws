@@ -2520,10 +2520,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -10898,8 +10898,8 @@ MonoBehaviour:
 
 
 
-    I almost fell for those fake vouchers because
-    the discounts looked so tempting.
+    I almost fell for those fake vouchers
+    because the discounts looked so tempting.
 
 
 
@@ -10908,11 +10908,12 @@ MonoBehaviour:
 
 
 
-    Now I know that I should always check
-    the details before trusting an online promotion.
+    Now I know that
+    I should always check the details before trusting an online promotion.
 
 
-    You''re a lifesaver!"'
+    You''re
+    a lifesaver!"'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 3b8b334c22b2dcb43827646b9195ab10, type: 2}
   m_sharedMaterial: {fileID: -1812728695440079429, guid: 3b8b334c22b2dcb43827646b9195ab10, type: 2}
@@ -12101,8 +12102,8 @@ MonoBehaviour:
 
 
 
-    I guess
-    I still have a lot to learn about online shopping safety. Can we try again?"'
+    I
+    guess I still have a lot to learn about online shopping safety. Can we try again?"'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 3b8b334c22b2dcb43827646b9195ab10, type: 2}
   m_sharedMaterial: {fileID: -1812728695440079429, guid: 3b8b334c22b2dcb43827646b9195ab10, type: 2}
@@ -22721,7 +22722,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1972663904
 RectTransform:
   m_ObjectHideFlags: 0
