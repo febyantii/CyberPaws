@@ -17,6 +17,7 @@ public class AntivirusPurgeController : MonoBehaviour
 
     [Header("Scene Configuration")]
     public string mapSceneName = "Level1";
+    public string completionKey = "Minigame_Macy";
 
     void Start()
     {
@@ -87,12 +88,18 @@ public class AntivirusPurgeController : MonoBehaviour
         }
     }
 
-    // CORRECT PANEL → OK → MAP
+    // CORRECT PANEL → OK → MAP ACT 1
     public void PressOK()
     {
+        // Simpan progress MiniGame 3
+        PlayerPrefs.SetInt(completionKey, 1);
+        PlayerPrefs.Save();
+
+        // Persiapkan popup misi biasa
         MissionPopupManager.PreparePopup();
 
-        Debug.Log("MINIGAME 3 SELESAI! Kembali ke Map Act 1.");
+        Debug.Log("MiniGame 3 selesai!");
+        Debug.Log("Progress tersimpan: " + completionKey);
 
         SceneManager.LoadScene(mapSceneName);
     }

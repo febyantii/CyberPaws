@@ -20,6 +20,7 @@ public class MiniGame2Controller : MonoBehaviour
 
     [Header("Scene Configuration")]
     public string mapSceneName = "Level1";
+    public string completionKey = "Minigame_Benny";
 
     private DraggableLink[] allLinks;
 
@@ -130,12 +131,18 @@ public class MiniGame2Controller : MonoBehaviour
         }
     }
 
-    // PAGE BENAR → OK → MAP
+    // PAGE BENAR → OK → MAP ACT 1
     public void FinishLevel()
     {
+        // Simpan progress MiniGame 2
+        PlayerPrefs.SetInt(completionKey, 1);
+        PlayerPrefs.Save();
+
+        // Persiapkan popup misi biasa
         MissionPopupManager.PreparePopup();
 
-        Debug.Log("LEVEL 2 SELESAI! Kembali ke Map Act 1.");
+        Debug.Log("MiniGame 2 selesai!");
+        Debug.Log("Progress tersimpan: " + completionKey);
 
         SceneManager.LoadScene(mapSceneName);
     }

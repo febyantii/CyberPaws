@@ -13,6 +13,7 @@ public class MiniGame1UI : MonoBehaviour
 
     [Header("Scene Configuration")]
     public string mapSceneName = "Level1";
+    public string completionKey = "Minigame_Froggie";
 
     void Start()
     {
@@ -69,12 +70,18 @@ public class MiniGame1UI : MonoBehaviour
         ScamQuestionPanel.SetActive(true);
     }
 
-    // CORRECT PANEL → CONTINUE → MAP
+    // CORRECT PANEL → CONTINUE → MAP ACT 1
     public void FinishMiniGame()
     {
+        // Simpan progress MiniGame 1
+        PlayerPrefs.SetInt(completionKey, 1);
+        PlayerPrefs.Save();
+
+        // Persiapkan popup misi biasa
         MissionPopupManager.PreparePopup();
 
-        Debug.Log("MiniGame 1 Selesai! Kembali ke Map Act 1.");
+        Debug.Log("MiniGame 1 selesai!");
+        Debug.Log("Progress tersimpan: " + completionKey);
 
         SceneManager.LoadScene(mapSceneName);
     }
