@@ -43,8 +43,8 @@ public class BellaManager : MonoBehaviour
     [Header("Instruction")]
     public TMP_Text websiteInstruction;
 
-    [Header("Scene Settings")]
-    public string mainGameSceneName;
+    [Header("ACT 2 SCENE SETTINGS")]
+    [SerializeField] private string act2SceneName;
 
     [Header("Slot Effect")]
     [Range(0f, 1f)]
@@ -552,15 +552,16 @@ public class BellaManager : MonoBehaviour
 
     private void BackToGame()
     {
-        if (string.IsNullOrEmpty(mainGameSceneName))
+        if (string.IsNullOrEmpty(act2SceneName))
         {
             Debug.LogWarning(
-                "Main Game Scene Name has not been assigned in BellaManager Inspector."
+                "Act 2 Scene Name has not been assigned in BellaManager Inspector."
             );
 
             return;
         }
 
-        SceneManager.LoadScene(mainGameSceneName);
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(act2SceneName);
     }
 }

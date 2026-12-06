@@ -1,7 +1,7 @@
 
 using UnityEngine;
 using TMPro;
-using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class GameTimerManager : MonoBehaviour
 {
@@ -21,7 +21,6 @@ public class GameTimerManager : MonoBehaviour
 
     [Header("FAILED GAME PANEL")]
     [SerializeField] private GameObject failedGamePanel;
-    [SerializeField] private Button restartButton;
 
     [Header("MAIN PANEL MANAGER")]
     [SerializeField] private MainPanelManager8 mainPanelManager;
@@ -47,27 +46,10 @@ public class GameTimerManager : MonoBehaviour
 
     private void Start()
     {
-        Debug.Log("GAME TIMER MANAGER STARTED!");
-
         if (failedGamePanel != null)
-        {
             failedGamePanel.SetActive(false);
-        }
-
-        if (restartButton != null)
-        {
-            restartButton.onClick.AddListener(RestartGame);
-        }
-        else
-        {
-            Debug.LogError("Restart Button belum dihubungkan!");
-        }
 
         StartTimer();
-
-        Debug.Log("Starting Time: " + startingTime);
-        Debug.Log("Current Time: " + currentTime);
-        Debug.Log("Timer Running: " + timerRunning);
     }
 
     private void Update()
@@ -116,9 +98,7 @@ public class GameTimerManager : MonoBehaviour
     public void ResumeTimer()
     {
         if (currentTime > 0f && !gameFailed)
-        {
             timerRunning = true;
-        }
     }
 
     // =====================================
@@ -141,15 +121,13 @@ public class GameTimerManager : MonoBehaviour
         gameFailed = false;
 
         if (failedGamePanel != null)
-        {
             failedGamePanel.SetActive(false);
-        }
 
         UpdateTimerUI();
     }
 
     // =====================================
-    // UPDATE TIMER TEXT
+    // UPDATE TIMER UI
     // =====================================
 
     private void UpdateTimerUI()
@@ -171,46 +149,46 @@ public class GameTimerManager : MonoBehaviour
 
     private void TimeIsUp()
     {
-        Debug.Log("MINIGAME 8: TIME'S UP!");
+        if (gameFailed)
+            return;
 
         gameFailed = true;
+        timerRunning = false;
 
-        mainGamePanel.SetActive(false);
-        paulaGamePanel.SetActive(false);
-        kevinGamePanel.SetActive(false);
-        bellaGamePanel.SetActive(false);
+        Debug.Log("MINIGAME 8: TIME'S UP!");
 
-        if (failedGamePanel != null)
+        if (mainPanelManager != null)
+        {
+            mainPanelManager.ShowTryAgainPanel();
+        }
+        else if (failedGamePanel != null)
         {
             failedGamePanel.SetActive(true);
-        }
-        else
-        {
-            Debug.LogWarning(
-                "GameTimerManager: FailedGamePanel belum dihubungkan!"
-            );
         }
     }
 
     // =====================================
-    // RESTART GAME
+    // TRY AGAIN - RESTART ENTIRE GAME
     // =====================================
 
     public void RestartGame()
     {
-        ResetTimer();
+        Debug.Log("MINIGAME 8: RESTARTING ENTIRE GAME!");
 
-        if (mainPanelManager != null)
-        {
-            mainPanelManager.ResetProgressForRestart();
-        }
-        else
-        {
-            Debug.LogWarning(
-                "GameTimerManager: MainPanelManager8 belum dihubungkan!"
-            );
-        }
+        Time.timeScale = 1f;
 
-        Debug.Log("MINIGAME 8: GAME RESTARTED!");
+        SceneManager.LoadScene(
+            SceneManager.GetActiveScene().buildIndex
+        );
+    }
+
+    // =====================================
+    // BACK TO SCENE
+    // CONNECT LATER
+    // =====================================
+
+    public void BackToScene()
+    {
+        Debug.Log("Act 2 scene will be connected later.");
     }
 }
