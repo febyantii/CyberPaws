@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -25,9 +26,16 @@ public class BellaGameManager : MonoBehaviour
     [SerializeField] private MainPanelManager mainPanelManager;
 
 
+    [Header("========== TIMER ==========")]
+
+    [SerializeField] private GameObject gameTimerObject;
+
+
     private int currentSMS = -1;
 
     private bool[] completedSMS = new bool[3];
+
+    private bool successHandled = false;
 
 
     private void Start()
@@ -68,6 +76,7 @@ public class BellaGameManager : MonoBehaviour
 
 
         currentSMS = -1;
+        successHandled = false;
     }
 
 
@@ -105,7 +114,6 @@ public class BellaGameManager : MonoBehaviour
 
 
         currentSMS = smsIndex;
-
 
         bellaSMSPanel.SetActive(false);
 
@@ -204,18 +212,17 @@ public class BellaGameManager : MonoBehaviour
     {
         Debug.Log("Correct answer!");
 
-
         completedSMS[currentSMS] = true;
 
-
         smsDetails[currentSMS].SetActive(false);
-
 
         // SMS menjadi gray / disabled
         smsItems[currentSMS].interactable = false;
 
-
         bellaCorrectPanel.SetActive(true);
+
+        // Update City Security Score
+        CityScoreManager.ModifyScore(5);
     }
 
 
@@ -227,14 +234,12 @@ public class BellaGameManager : MonoBehaviour
     {
         Debug.Log("Wrong answer!");
 
-
         smsDetails[currentSMS].SetActive(false);
 
-
-        // SMS TIDAK di-disable
-        // sehingga masih bisa dicoba lagi
-
         bellaWrongPanel.SetActive(true);
+
+        // Update City Security Score
+        CityScoreManager.ModifyScore(-5);
     }
 
 
@@ -292,20 +297,33 @@ public class BellaGameManager : MonoBehaviour
 
     private void OpenSuccessPanel()
     {
+        if (successHandled) return;
+
+        successHandled = true;
+
         bellaSMSPanel.SetActive(false);
 
         bellaCorrectPanel.SetActive(false);
         bellaWrongPanel.SetActive(false);
+
+
+        // STOP TIMER
+        if (gameTimerObject != null)
+        {
+            gameTimerObject.SetActive(false);
+
+            Debug.Log("TIMER STOPPED! Bella completed all SMS.");
+        }
+
 
         bellaSuccessPanel.SetActive(true);
 
         Debug.Log("BELLA COMPLETED!");
     }
 
-    
+
     // =========================================================
     // RESET BELLA GAME
-    // Dipanggil ketika player menekan Restart
     // =========================================================
 
     public void ResetBellaGame()
@@ -324,18 +342,11 @@ public class BellaGameManager : MonoBehaviour
     {
         bellaSuccessPanel.SetActive(false);
 
-
-        // Bella selesai
         mainPanelManager.LockBella();
 
-
-        // Mia dibuka
         mainPanelManager.UnlockMia();
 
-
-        // Kembali ke Main Menu
         mainPanelManager.BackToMainMenu();
-
 
         Debug.Log("Bella completed → Mia unlocked.");
     }

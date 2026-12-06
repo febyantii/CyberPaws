@@ -1,6 +1,8 @@
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class AntivirusPurgeController : MonoBehaviour
 {
@@ -12,6 +14,10 @@ public class AntivirusPurgeController : MonoBehaviour
 
     [Header("Purge UI")]
     public PurgeHandleResult handleResult;
+
+    [Header("Scene Configuration")]
+    public string mapSceneName = "Level1";
+    public string completionKey = "Minigame_Macy";
 
     void Start()
     {
@@ -52,11 +58,9 @@ public class AntivirusPurgeController : MonoBehaviour
         correctPanel.SetActive(true);
         tryAgainPanel.SetActive(false);
 
-        // --- TAMBAHAN LOGIC SKOR ---
-        // Tambah skor acak 8% - 10%
         int bonus = Random.Range(5, 6);
         CityScoreManager.ModifyScore(bonus);
-        
+
         Debug.Log($"Purge Berhasil! Security Score bertambah {bonus}%");
     }
 
@@ -66,8 +70,6 @@ public class AntivirusPurgeController : MonoBehaviour
         correctPanel.SetActive(false);
         tryAgainPanel.SetActive(true);
 
-        // --- TAMBAHAN LOGIC SKOR ---
-        // Potong skor acak 2% - 5%
         int penalty = Random.Range(5, 6);
         CityScoreManager.ModifyScore(-penalty);
 
@@ -86,8 +88,19 @@ public class AntivirusPurgeController : MonoBehaviour
         }
     }
 
+    // CORRECT PANEL → OK → MAP ACT 1
     public void PressOK()
     {
-        correctPanel.SetActive(false);
+        // Simpan progress MiniGame 3
+        PlayerPrefs.SetInt(completionKey, 1);
+        PlayerPrefs.Save();
+
+        // Persiapkan popup misi biasa
+        MissionPopupManager.PreparePopup();
+
+        Debug.Log("MiniGame 3 selesai!");
+        Debug.Log("Progress tersimpan: " + completionKey);
+
+        SceneManager.LoadScene(mapSceneName);
     }
 }

@@ -1,14 +1,19 @@
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class MiniGame1UI : MonoBehaviour
 {
-    // Panel yang ada di Hierarchy
     public GameObject DialoguePanel;
     public GameObject ScamQuestionPanel;
     public GameObject CorrectPanel;
     public GameObject WrongPanel;
+
+    [Header("Scene Configuration")]
+    public string mapSceneName = "Level1";
+    public string completionKey = "Minigame_Froggie";
 
     void Start()
     {
@@ -35,30 +40,24 @@ public class MiniGame1UI : MonoBehaviour
         ScamQuestionPanel.SetActive(true);
     }
 
-    // ==============================
     // PILIH LEGIT = SALAH
-    // ==============================
     public void ChooseLegit()
     {
         HideAllPanels();
         WrongPanel.SetActive(true);
 
-        // Potong skor acak 2% - 5%
         int penalty = Random.Range(5, 6);
         CityScoreManager.ModifyScore(-penalty);
 
         Debug.Log($"Pilihan Salah! Security Score berkurang {penalty}%");
     }
 
-    // ==============================
     // PILIH SCAM = BENAR
-    // ==============================
     public void ChooseScam()
     {
         HideAllPanels();
         CorrectPanel.SetActive(true);
 
-        // Tambah skor acak 8% - 10%
         int bonus = Random.Range(5, 6);
         CityScoreManager.ModifyScore(bonus);
 
@@ -71,10 +70,19 @@ public class MiniGame1UI : MonoBehaviour
         ScamQuestionPanel.SetActive(true);
     }
 
+    // CORRECT PANEL → CONTINUE → MAP ACT 1
     public void FinishMiniGame()
     {
-        // Kosongin aja / tinggalin buat Debug.Log,
-        // karena perpindahan scene udah di-handle sama tombol continue kamu!
-        Debug.Log("MiniGame 1 Selesai!");
+        // Simpan progress MiniGame 1
+        PlayerPrefs.SetInt(completionKey, 1);
+        PlayerPrefs.Save();
+
+        // Persiapkan popup misi biasa
+        MissionPopupManager.PreparePopup();
+
+        Debug.Log("MiniGame 1 selesai!");
+        Debug.Log("Progress tersimpan: " + completionKey);
+
+        SceneManager.LoadScene(mapSceneName);
     }
 }

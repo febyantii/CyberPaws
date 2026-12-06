@@ -1,4 +1,8 @@
+
+using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class MiniGame2Controller : MonoBehaviour
 {
@@ -14,11 +18,11 @@ public class MiniGame2Controller : MonoBehaviour
     public DropZone ServerDropZone;
     public DropZone TrashDropZone;
 
-    private DraggableLink[] allLinks;
+    [Header("Scene Configuration")]
+    public string mapSceneName = "Level1";
+    public string completionKey = "Minigame_Benny";
 
-    // =========================================
-    // JUMLAH SEMUA LINK
-    // =========================================
+    private DraggableLink[] allLinks;
 
     public int TotalLinks
     {
@@ -35,23 +39,17 @@ public class MiniGame2Controller : MonoBehaviour
 
     private void Start()
     {
-        // Aktifkan sebentar supaya semua DraggableLink menjalankan Awake()
         InspeksiPanel.SetActive(true);
 
-        // Ambil semua DraggableLink
         allLinks =
             InspeksiPanel.GetComponentsInChildren<DraggableLink>(true);
 
         Debug.Log("Total link: " + TotalLinks);
 
-        // Tampilkan Dialogue dan sembunyikan panel lainnya
         ShowDialogue();
     }
 
-    // =========================================
     // AWAL GAME
-    // =========================================
-
     public void ShowDialogue()
     {
         DialoguePanel.SetActive(true);
@@ -62,10 +60,7 @@ public class MiniGame2Controller : MonoBehaviour
         ResetGame();
     }
 
-    // =========================================
     // KLIK INSPEKSI
-    // =========================================
-
     public void OpenInspection()
     {
         DialoguePanel.SetActive(false);
@@ -76,44 +71,31 @@ public class MiniGame2Controller : MonoBehaviour
         ResetGame();
     }
 
-    // =========================================
     // SALAH
-    // =========================================
-
     public void ShowWrong()
     {
         InspeksiPanel.SetActive(false);
         PageSalah.SetActive(true);
 
-        // --- TAMBAHAN LOGIC SKOR ---
-        // Potong skor acak 2% - 5%
         int penalty = Random.Range(5, 6);
         CityScoreManager.ModifyScore(-penalty);
-        
+
         Debug.Log($"Ada link yang salah! Security Score berkurang {penalty}%");
     }
 
-    // =========================================
     // SEMUA BENAR
-    // =========================================
-
     public void ShowCorrect()
     {
         InspeksiPanel.SetActive(false);
         PageBenar.SetActive(true);
 
-        // --- TAMBAHAN LOGIC SKOR ---
-        // Tambah skor acak 8% - 10%
         int bonus = Random.Range(5, 6);
         CityScoreManager.ModifyScore(bonus);
 
         Debug.Log($"Semua link benar! Security Score bertambah {bonus}%");
     }
 
-    // =========================================
-    // KLIK TRY AGAIN
-    // =========================================
-
+    // TRY AGAIN
     public void Retry()
     {
         PageSalah.SetActive(false);
@@ -122,16 +104,11 @@ public class MiniGame2Controller : MonoBehaviour
         ResetGame();
     }
 
-    // =========================================
     // RESET GAME
-    // =========================================
-
     private void ResetGame()
     {
-        // Reset data hasil drop
         DropZone.ResetAllResults();
 
-        // Reset daftar item dalam zone
         if (ServerDropZone != null)
         {
             ServerDropZone.ClearPlacedItems();
@@ -142,8 +119,6 @@ public class MiniGame2Controller : MonoBehaviour
             TrashDropZone.ClearPlacedItems();
         }
 
-        // Kembalikan semua link
-        // ke posisi awal
         if (allLinks != null)
         {
             foreach (DraggableLink link in allLinks)
@@ -156,14 +131,19 @@ public class MiniGame2Controller : MonoBehaviour
         }
     }
 
-    // =========================================
-    // KLIK OK DI PAGE BENAR
-    // =========================================
-
+    // PAGE BENAR → OK → MAP ACT 1
     public void FinishLevel()
     {
-        PageBenar.SetActive(false);
+        // Simpan progress MiniGame 2
+        PlayerPrefs.SetInt(completionKey, 1);
+        PlayerPrefs.Save();
 
-        Debug.Log("LEVEL 2 SELESAI!");
+        // Persiapkan popup misi biasa
+        MissionPopupManager.PreparePopup();
+
+        Debug.Log("MiniGame 2 selesai!");
+        Debug.Log("Progress tersimpan: " + completionKey);
+
+        SceneManager.LoadScene(mapSceneName);
     }
 }
