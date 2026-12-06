@@ -12,6 +12,9 @@ public class MainPanelManager8 : MonoBehaviour
     public GameObject kevinGamePanel;
     public GameObject bellaGamePanel;
 
+    [Header("TRY AGAIN PANEL")]
+    public GameObject tryAgainPanel;
+
     [Header("CHARACTER BUTTONS")]
     public Button paulaButton;
     public Button kevinButton;
@@ -27,13 +30,31 @@ public class MainPanelManager8 : MonoBehaviour
     private bool kevinCompleted = false;
     private bool bellaCompleted = false;
 
+    private bool tryAgainShown = false;
+
     private void Start()
     {
         paulaButton.onClick.AddListener(StartPaula);
         kevinButton.onClick.AddListener(StartKevin);
         bellaButton.onClick.AddListener(StartBella);
 
+        // Hide Try Again panel at the beginning
+        if (tryAgainPanel != null)
+            tryAgainPanel.SetActive(false);
+
         ShowMainGamePanel();
+    }
+
+    private void Update()
+    {
+        // Check whether the timer has run out
+        if (timerManager != null &&
+            timerManager.IsGameFailed &&
+            !bellaCompleted &&
+            !tryAgainShown)
+        {
+            ShowTryAgainPanel();
+        }
     }
 
     // =====================================
@@ -42,6 +63,12 @@ public class MainPanelManager8 : MonoBehaviour
 
     public void ShowMainGamePanel()
     {
+        if (timerManager != null && timerManager.IsGameFailed)
+        {
+            ShowTryAgainPanel();
+            return;
+        }
+
         mainGamePanel.SetActive(true);
 
         paulaGamePanel.SetActive(false);
@@ -115,10 +142,41 @@ public class MainPanelManager8 : MonoBehaviour
 
         bellaCompleted = true;
 
-        // Stop timer when all levels are completed
+        // Stop timer when all characters are rescued
         timerManager.StopTimer();
 
         ShowMainGamePanel();
+    }
+
+    // =====================================
+    // TRY AGAIN / GAME OVER
+    // =====================================
+
+    public void ShowTryAgainPanel()
+    {
+        if (tryAgainShown || bellaCompleted)
+            return;
+
+        tryAgainShown = true;
+
+        // Hide all game panels
+        mainGamePanel.SetActive(false);
+        paulaGamePanel.SetActive(false);
+        kevinGamePanel.SetActive(false);
+        bellaGamePanel.SetActive(false);
+
+        // Show Try Again panel
+        if (tryAgainPanel != null)
+        {
+            tryAgainPanel.SetActive(true);
+        }
+
+        // Disable character buttons
+        paulaButton.interactable = false;
+        kevinButton.interactable = false;
+        bellaButton.interactable = false;
+
+        Debug.Log("GAME OVER! Failed to rescue Paula, Kevin, and Bella.");
     }
 
     // =====================================
@@ -150,6 +208,11 @@ public class MainPanelManager8 : MonoBehaviour
         paulaCompleted = false;
         kevinCompleted = false;
         bellaCompleted = false;
+
+        tryAgainShown = false;
+
+        if (tryAgainPanel != null)
+            tryAgainPanel.SetActive(false);
 
         if (paulaManager != null)
         {
