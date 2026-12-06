@@ -1,5 +1,6 @@
+
 using UnityEngine;
-using UnityEngine.SceneManagement; // Ini tambahan wajib untuk pindah scene
+using UnityEngine.SceneManagement;
 
 public class FrankieGameManager : MonoBehaviour
 {
@@ -15,20 +16,10 @@ public class FrankieGameManager : MonoBehaviour
     [Header("========== MAIN PANEL MANAGER ==========")]
     [SerializeField] private MainPanelManager mainPanelManager;
 
-
-    // =====================================================
-    // START
-    // =====================================================
-
     private void Start()
     {
         SetupFrankie();
     }
-
-
-    // =====================================================
-    // INITIAL SETUP
-    // =====================================================
 
     private void SetupFrankie()
     {
@@ -48,11 +39,6 @@ public class FrankieGameManager : MonoBehaviour
             tryAgainPanel.SetActive(false);
     }
 
-
-    // =====================================================
-    // PROFILE → SMS
-    // =====================================================
-
     public void ContinueFromProfile()
     {
         if (characterProfilePanel != null)
@@ -63,11 +49,6 @@ public class FrankieGameManager : MonoBehaviour
 
         Debug.Log("FRANKIE → SMS Panel");
     }
-
-
-    // =====================================================
-    // SMS → GAME DETAIL
-    // =====================================================
 
     public void CheckDevice()
     {
@@ -80,11 +61,6 @@ public class FrankieGameManager : MonoBehaviour
         Debug.Log("FRANKIE → Game Detail");
     }
 
-
-    // =====================================================
-    // GAME DETAIL → TRY AGAIN
-    // =====================================================
-
     public void ShowTryAgain()
     {
         if (gameDetailPanel != null)
@@ -95,11 +71,6 @@ public class FrankieGameManager : MonoBehaviour
 
         Debug.Log("FRANKIE → Try Again Panel");
     }
-
-
-    // =====================================================
-    // TRY AGAIN → GAME DETAIL
-    // =====================================================
 
     public void TryAgain()
     {
@@ -112,11 +83,6 @@ public class FrankieGameManager : MonoBehaviour
         Debug.Log("FRANKIE → Game Detail Again");
     }
 
-
-    // =====================================================
-    // GAME DETAIL → CONGRATULATION
-    // =====================================================
-
     public void ShowCongratulation()
     {
         if (gameDetailPanel != null)
@@ -128,11 +94,6 @@ public class FrankieGameManager : MonoBehaviour
         Debug.Log("FRANKIE → CONGRATULATION!");
     }
 
-    
-    // =====================================================
-    // RESET FRANKIE GAME
-    // =====================================================
-
     public void ResetFrankieGame()
     {
         SetupFrankie();
@@ -140,20 +101,11 @@ public class FrankieGameManager : MonoBehaviour
         Debug.Log("Frankie game reset to initial state.");
     }
 
-
-
-    // =====================================================
-    // CONGRATULATION → PINDAH KE CLOSING SCENE
-    // =====================================================
-
+    // CONGRATULATION → CLOSING SCENE ACT 1
     public void BackToHome()
     {
-        if (congratulationPanel != null)
-            congratulationPanel.SetActive(false);
+        Debug.Log("FRANKIE COMPLETED → ClosingSceneAct1");
 
-        Debug.Log("FRANKIE COMPLETED → Langsung pindah ke Closing Scene");
-        
-        // Memuat scene penutup hasil akhir (Pastikan namamu di sini sama persis dengan nama Scene baru yang kamu buat)
-        SceneManager.LoadScene("ClosingScene"); 
+        SceneManager.LoadScene("ClosingSceneAct1");
     }
 }

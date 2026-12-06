@@ -541,6 +541,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: level2
       objectReference: {fileID: 0}
+    - target: {fileID: 3925011330973290743, guid: e75c70b5114d7a74f906920114aa49bd, type: 3}
+      propertyPath: mapSceneName
+      value: Act1_SuburbanDistrict
+      objectReference: {fileID: 0}
     - target: {fileID: 4711832461308839960, guid: e75c70b5114d7a74f906920114aa49bd, type: 3}
       propertyPath: m_text
       value: Macy Mouse Message Inspection
@@ -688,18 +692,18 @@ PrefabInstance:
     - target: {fileID: 7253199094718335313, guid: e75c70b5114d7a74f906920114aa49bd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 5467139819005921848}
+      objectReference: {fileID: 5467139819005921849}
     - target: {fileID: 7253199094718335313, guid: e75c70b5114d7a74f906920114aa49bd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7253199094718335313, guid: e75c70b5114d7a74f906920114aa49bd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: CompleteMinigameAndReturn
+      value: FinishLevel
       objectReference: {fileID: 0}
     - target: {fileID: 7253199094718335313, guid: e75c70b5114d7a74f906920114aa49bd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: ReturnToMainScene, Assembly-CSharp
+      value: MiniGame2Controller, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 7253199094718335313, guid: e75c70b5114d7a74f906920114aa49bd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
@@ -747,6 +751,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mainAreaSceneName: Act1_SuburbanDistrict
   minigameKey: Minigame_Macy
+--- !u!114 &5467139819005921849 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3925011330973290743, guid: e75c70b5114d7a74f906920114aa49bd, type: 3}
+  m_PrefabInstance: {fileID: 5467139819005921846}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ebc5f93a2c9a55489b42011920c994f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

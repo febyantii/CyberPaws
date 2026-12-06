@@ -410,6 +410,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 759734111160835623, guid: 1a443fd56b6524d499c7dfbc682ef209, type: 3}
+      propertyPath: mapSceneName
+      value: Act1_SuburbanDistrict
+      objectReference: {fileID: 0}
     - target: {fileID: 3638603961586711793, guid: 1a443fd56b6524d499c7dfbc682ef209, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -513,14 +517,14 @@ PrefabInstance:
     - target: {fileID: 8141958234561558158, guid: 1a443fd56b6524d499c7dfbc682ef209, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 3906239950728036787}
+      objectReference: {fileID: 3906239950728036789}
     - target: {fileID: 8141958234561558158, guid: 1a443fd56b6524d499c7dfbc682ef209, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: CompleteMinigameAndReturn
+      value: PressOK
       objectReference: {fileID: 0}
     - target: {fileID: 8141958234561558158, guid: 1a443fd56b6524d499c7dfbc682ef209, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: ReturnToMainScene, Assembly-CSharp
+      value: AntivirusPurgeController, Assembly-CSharp
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -557,6 +561,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3638603961586711793, guid: 1a443fd56b6524d499c7dfbc682ef209, type: 3}
   m_PrefabInstance: {fileID: 3906239950728036785}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &3906239950728036789 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 759734111160835623, guid: 1a443fd56b6524d499c7dfbc682ef209, type: 3}
+  m_PrefabInstance: {fileID: 3906239950728036785}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3befec224198b0442a2c905f5c226a36, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

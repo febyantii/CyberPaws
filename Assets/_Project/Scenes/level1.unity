@@ -425,22 +425,26 @@ PrefabInstance:
     - target: {fileID: 6541210382286085263, guid: cfe58b97ff96f4d4b9648725367c3370, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 8704451511222032363}
+      objectReference: {fileID: 8704451511222032370}
     - target: {fileID: 6541210382286085263, guid: cfe58b97ff96f4d4b9648725367c3370, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6541210382286085263, guid: cfe58b97ff96f4d4b9648725367c3370, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: CompleteMinigameAndReturn
+      value: FinishMiniGame
       objectReference: {fileID: 0}
     - target: {fileID: 6541210382286085263, guid: cfe58b97ff96f4d4b9648725367c3370, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: ReturnToMainScene, Assembly-CSharp
+      value: MiniGame1UI, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 6541210382286085263, guid: cfe58b97ff96f4d4b9648725367c3370, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: MiniGame1UI, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 8383384716376284042, guid: cfe58b97ff96f4d4b9648725367c3370, type: 3}
+      propertyPath: mapSceneName
+      value: Act1_SuburbanDistrict
       objectReference: {fileID: 0}
     - target: {fileID: 8820433148478917854, guid: cfe58b97ff96f4d4b9648725367c3370, type: 3}
       propertyPath: m_Pivot.x
@@ -561,6 +565,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 8820433148478917854, guid: cfe58b97ff96f4d4b9648725367c3370, type: 3}
   m_PrefabInstance: {fileID: 8704451511222032361}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &8704451511222032370 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8383384716376284042, guid: cfe58b97ff96f4d4b9648725367c3370, type: 3}
+  m_PrefabInstance: {fileID: 8704451511222032361}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 300e937c6336a1646a8e0792f0f3ee8f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

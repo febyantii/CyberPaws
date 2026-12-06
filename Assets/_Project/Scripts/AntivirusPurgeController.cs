@@ -1,6 +1,8 @@
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class AntivirusPurgeController : MonoBehaviour
 {
@@ -12,6 +14,9 @@ public class AntivirusPurgeController : MonoBehaviour
 
     [Header("Purge UI")]
     public PurgeHandleResult handleResult;
+
+    [Header("Scene Configuration")]
+    public string mapSceneName = "Level1";
 
     void Start()
     {
@@ -52,11 +57,9 @@ public class AntivirusPurgeController : MonoBehaviour
         correctPanel.SetActive(true);
         tryAgainPanel.SetActive(false);
 
-        // --- TAMBAHAN LOGIC SKOR ---
-        // Tambah skor acak 8% - 10%
         int bonus = Random.Range(5, 6);
         CityScoreManager.ModifyScore(bonus);
-        
+
         Debug.Log($"Purge Berhasil! Security Score bertambah {bonus}%");
     }
 
@@ -66,8 +69,6 @@ public class AntivirusPurgeController : MonoBehaviour
         correctPanel.SetActive(false);
         tryAgainPanel.SetActive(true);
 
-        // --- TAMBAHAN LOGIC SKOR ---
-        // Potong skor acak 2% - 5%
         int penalty = Random.Range(5, 6);
         CityScoreManager.ModifyScore(-penalty);
 
@@ -86,8 +87,13 @@ public class AntivirusPurgeController : MonoBehaviour
         }
     }
 
+    // CORRECT PANEL → OK → MAP
     public void PressOK()
     {
-        correctPanel.SetActive(false);
+        MissionPopupManager.PreparePopup();
+
+        Debug.Log("MINIGAME 3 SELESAI! Kembali ke Map Act 1.");
+
+        SceneManager.LoadScene(mapSceneName);
     }
 }

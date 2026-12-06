@@ -5692,7 +5692,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 344886165}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1591916720}
+        m_TargetAssemblyTypeName: NextLevelButton, Assembly-CSharp
+        m_MethodName: GoToNextLevel
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &344886165
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10915,11 +10927,11 @@ MonoBehaviour:
     Now I know that I should always check
     the details before trusting an online promotion.
 
-    I almost fell for those fake vouchers
-    because the discounts looked so tempting.
+    I almost fell for those
+    fake vouchers because the discounts looked so tempting.
 
-    Now I know that I should always
-    check the details before trusting an online promotion.
+    Now I know that
+    I should always check the details before trusting an online promotion.
 
     You''re
     a lifesaver!"'
@@ -19043,6 +19055,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1591916718}
   - component: {fileID: 1591916719}
+  - component: {fileID: 1591916720}
   m_Layer: 5
   m_Name: BellaGameManager
   m_TagString: Untagged
@@ -19130,10 +19143,23 @@ MonoBehaviour:
   foundText: {fileID: 1125010825}
   mistakesText: {fileID: 796023586}
   websiteInstruction: {fileID: 1322442555}
-  act2SceneName: 
+  act2SceneName: ClosingSceneAct2
   effectAlpha: 0.3
   correctColor: {r: 0.2, g: 0.9, b: 0.3, a: 1}
   wrongColor: {r: 1, g: 0.2, b: 0.2, a: 1}
+--- !u!114 &1591916720
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1591916717}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e2bd48dfab98574a9519a2fe2531e5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  nextSceneName: ClosingSceneAct2
 --- !u!1 &1592932884
 GameObject:
   m_ObjectHideFlags: 0
