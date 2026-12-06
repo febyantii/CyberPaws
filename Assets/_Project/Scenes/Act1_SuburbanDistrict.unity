@@ -8103,7 +8103,7 @@ MonoBehaviour:
   finalExamPopupPanel: {fileID: 2001072310}
   nextButton: {fileID: 1523895448}
   finalExamSceneName: MiniGame3
-  popupDelay: 1.5
+  popupDelay: 1
 --- !u!4 &1760681331
 Transform:
   m_ObjectHideFlags: 0
